@@ -1,0 +1,50 @@
+{
+  "ECDSA-P256": {
+    "slug": "ecdsa_p256",
+    "root_der_bytes": 569,
+    "intermediate_der_bytes": 614,
+    "leaf_der_bytes": 687,
+    "chain_der_bytes": 1301,
+    "leaf_pem_bytes": 985,
+    "intermediate_pem_bytes": 887,
+    "chain_pem_bytes": 1872,
+    "iw10_limit_bytes": 14480,
+    "chain_exceeds_iw10": false
+  },
+  "ECDSA-P384": {
+    "slug": "ecdsa_p384",
+    "root_der_bytes": 630,
+    "intermediate_der_bytes": 677,
+    "leaf_der_bytes": 748,
+    "chain_der_bytes": 1425,
+    "leaf_pem_bytes": 1070,
+    "intermediate_pem_bytes": 973,
+    "chain_pem_bytes": 2043,
+    "iw10_limit_bytes": 14480,
+    "chain_exceeds_iw10": false
+  },
+  "ML-DSA-44": {
+    "slug": "mldsa44",
+    "root_der_bytes": 4164,
+    "intermediate_der_bytes": 4209,
+    "leaf_der_bytes": 4282,
+    "chain_der_bytes": 8491,
+    "leaf_pem_bytes": 5856,
+    "intermediate_pem_bytes": 5754,
+    "chain_pem_bytes": 11610,
+    "iw10_limit_bytes": 14480,
+    "chain_exceeds_iw10": false
+  },
+  "ML-DSA-65": {
+    "slug": "mldsa65",
+    "root_der_bytes": 5693,
+    "intermediate_der_bytes": 5738,
+    "leaf_der_bytes": 5811,
+    "chain_der_bytes": 11549,
+    "leaf_pem_bytes": 7924,
+    "intermediate_pem_bytes": 7826,
+    "chain_pem_bytes": 15750,
+    "iw10_limit_bytes": 14480,
+    "chain_exceeds_iw10": false
+  }
+}

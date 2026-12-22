@@ -1,0 +1,88 @@
+{
+  "timestamp_utc": "2026-12-22T21:41:52.780306+00:00",
+  "mode": "full",
+  "seed": 20261222,
+  "blocks": 5,
+  "topology": "ip netns (ns_client 10.200.1.1/24 <-> ns_server 10.200.1.2/24 via veth, offloads=off)",
+  "kernel": "6.18.58.1-microsoft-standard-WSL2",
+  "os": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "cpu_model": "Intel(R) Core(TM) i5-14450HX",
+  "cpu_logical_threads": 16,
+  "cpu_flags_relevant": "adx aes avx avx2 bmi1 bmi2 constant_tsc rdtscp sha_ni",
+  "openssl_version": "OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)",
+  "gcc_version": "gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+  "liboqs_version": "0.15.0",
+  "oqsprovider_module": "/usr/lib/x86_64-linux-gnu/ossl-modules/oqsprovider.so",
+  "python_version": "3.14.4",
+  "python_packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.7+dfsg1",
+    "seaborn": "0.13.2"
+  },
+  "tcpdump_version": "tcpdump version 4.99.6",
+  "src_cflags": "-O3 -march=native -Wall -Wextra -Werror -std=c11",
+  "pki_hierarchy": "Root CA -> Intermediate CA -> Server Leaf (SAN: localhost, servicos.portal.ufpr.br, 127.0.0.1, 10.200.1.2)",
+  "cert_sizes": {
+    "ECDSA-P256": {
+      "slug": "ecdsa_p256",
+      "root_der_bytes": 569,
+      "intermediate_der_bytes": 614,
+      "leaf_der_bytes": 687,
+      "chain_der_bytes": 1301,
+      "leaf_pem_bytes": 985,
+      "intermediate_pem_bytes": 887,
+      "chain_pem_bytes": 1872,
+      "iw10_limit_bytes": 14480,
+      "chain_exceeds_iw10": false
+    },
+    "ECDSA-P384": {
+      "slug": "ecdsa_p384",
+      "root_der_bytes": 630,
+      "intermediate_der_bytes": 677,
+      "leaf_der_bytes": 748,
+      "chain_der_bytes": 1425,
+      "leaf_pem_bytes": 1070,
+      "intermediate_pem_bytes": 973,
+      "chain_pem_bytes": 2043,
+      "iw10_limit_bytes": 14480,
+      "chain_exceeds_iw10": false
+    },
+    "ML-DSA-44": {
+      "slug": "mldsa44",
+      "root_der_bytes": 4164,
+      "intermediate_der_bytes": 4209,
+      "leaf_der_bytes": 4282,
+      "chain_der_bytes": 8491,
+      "leaf_pem_bytes": 5856,
+      "intermediate_pem_bytes": 5754,
+      "chain_pem_bytes": 11610,
+      "iw10_limit_bytes": 14480,
+      "chain_exceeds_iw10": false
+    },
+    "ML-DSA-65": {
+      "slug": "mldsa65",
+      "root_der_bytes": 5693,
+      "intermediate_der_bytes": 5738,
+      "leaf_der_bytes": 5811,
+      "chain_der_bytes": 11549,
+      "leaf_pem_bytes": 7924,
+      "intermediate_pem_bytes": 7826,
+      "chain_pem_bytes": 15750,
+      "iw10_limit_bytes": 14480,
+      "chain_exceeds_iw10": false
+    }
+  },
+  "total_runtime_s": 3130.83,
+  "suite_runtimes_s": {
+    "microbench": 36.9,
+    "providers": 20.57,
+    "network_profiles": 717.12,
+    "ttfb_ttlb": 609.56,
+    "mtu_pcap": 21.15,
+    "loss_asymmetric": 621.87,
+    "throughput": 683.48,
+    "auth_chains_iw": 420.06
+  }
+}

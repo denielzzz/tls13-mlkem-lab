@@ -1,0 +1,54 @@
+{
+  "n_per_cell": 1000,
+  "alpha_two_sided": 0.05,
+  "target_power": 0.8,
+  "z_alpha_half": 1.95996,
+  "z_beta": 0.84162,
+  "mde_by_baseline": {
+    "p0_1pct": {
+      "baseline_p0": 0.01,
+      "mde_abs_pp": 1.68,
+      "detectable_p1": 0.0268
+    },
+    "p0_2pct": {
+      "baseline_p0": 0.02,
+      "mde_abs_pp": 2.16,
+      "detectable_p1": 0.0416
+    },
+    "p0_4pct": {
+      "baseline_p0": 0.04,
+      "mde_abs_pp": 2.83,
+      "detectable_p1": 0.0683
+    },
+    "p0_5pct": {
+      "baseline_p0": 0.05,
+      "mde_abs_pp": 3.1,
+      "detectable_p1": 0.081
+    },
+    "p0_10pct": {
+      "baseline_p0": 0.1,
+      "mde_abs_pp": 4.07,
+      "detectable_p1": 0.1407
+    }
+  },
+  "theoretical_1seg_vs_2seg": {
+    "uplink_1pct_1seg_vs_2seg": {
+      "p_1seg": 0.01,
+      "p_2seg": 0.0199,
+      "diff_pp": 0.99,
+      "power": 0.446
+    },
+    "uplink_2pct_1seg_vs_2seg": {
+      "p_1seg": 0.02,
+      "p_2seg": 0.0396,
+      "diff_pp": 1.96,
+      "power": 0.7319
+    },
+    "uplink_5pct_1seg_vs_2seg": {
+      "p_1seg": 0.05,
+      "p_2seg": 0.0975,
+      "diff_pp": 4.75,
+      "power": 0.9827
+    }
+  }
+}

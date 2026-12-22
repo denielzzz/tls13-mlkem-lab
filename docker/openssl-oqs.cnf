@@ -1,0 +1,26 @@
+# ==============================================================================
+# openssl-oqs.cnf — Configuração OpenSSL 3.x habilitando default + oqsprovider
+# ==============================================================================
+openssl_conf = openssl_init
+
+[openssl_init]
+providers = provider_sect
+ssl_conf = ssl_sect
+
+[provider_sect]
+default = default_sect
+oqsprovider = oqsprovider_sect
+
+[default_sect]
+activate = 1
+
+[oqsprovider_sect]
+activate = 1
+
+[ssl_sect]
+system_default = system_default_sect
+
+[system_default_sect]
+MinProtocol = TLSv1.3
+MaxProtocol = TLSv1.3
+Groups = X25519:secp256r1:secp384r1:mlkem512:mlkem768:mlkem1024:p256_mlkem512:x25519_mlkem768:p256_mlkem768:p384_mlkem1024
